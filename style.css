@@ -585,6 +585,22 @@ button, a {
   margin-bottom: 32px;
 }
 
+.section-read-more {
+  font-size: 13px;
+  font-weight: 800;
+  color: #0d7cff;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.section-read-more:hover {
+  color: #4da6ff;
+  text-decoration: underline;
+}
+
 /* About section */
 .about-grid {
   display: grid;
@@ -1368,6 +1384,39 @@ button, a {
   line-height: 1.75;
   color: rgba(255, 255, 255, 0.6);
   margin: 0;
+}
+
+/* Bonus card links (clickable promos) */
+.bonus-card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.bonus-card-link .bonus-detail-card {
+  cursor: pointer;
+}
+
+.bonus-card-link:hover .bonus-detail-card {
+  border-color: rgba(13, 124, 255, 0.6);
+  background: rgba(13, 124, 255, 0.12);
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(13, 124, 255, 0.15);
+}
+
+.bonus-read-more {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 12px;
+  font-weight: 800;
+  color: #0d7cff;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+.bonus-card-link:hover .bonus-read-more {
+  color: #4da6ff;
 }
 
 /* Mobile Experience */
